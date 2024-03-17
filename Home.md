@@ -65,4 +65,9 @@ changing image passsword
 as we can see the sizes are reduced 
 ![renamed names](https://github.com/harinihari012/7376212AL115/assets/104426738/b11634e1-5a1c-4a1e-bfcc-a2b60c2f798b)
 
+13.pushing file 
+![git pushing into harini hari github](https://github.com/harinihari012/7376212AL115/assets/104426738/17b68ee7-10a7-4af8-8cad-667a35d4ea15)
+
+![Screenshot 2024-03-17 165044](https://github.com/harinihari012/7376212AL115/assets/104426738/8011368a-8460-44f1-a31f-3840ae7299e6)
+
 
