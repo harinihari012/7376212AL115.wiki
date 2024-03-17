@@ -10,3 +10,8 @@ HARINI H (AIML)
 ![docker installation and open](https://github.com/harinihari012/7376212AL115/assets/104426738/25ef93af-d9b7-4e0e-ae23-689883e560c6)
 5.downloaded postman and created an account 
 ![post man account](https://github.com/harinihari012/7376212AL115/assets/104426738/491ca0c1-184c-4a7b-b628-9f040bea48c4)
+6.writing hello world code in vs with go lang extension
+![image](https://github.com/harinihari012/7376212AL115/assets/104426738/ed07111b-30eb-43ed-81e7-9c1636ec6db4)
+7.running go lang :
+![image](https://github.com/harinihari012/7376212AL115/assets/104426738/c4c79f27-89c9-4cf9-990c-33903d39ae16)
+
