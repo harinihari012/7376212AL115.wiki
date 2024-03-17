@@ -40,5 +40,10 @@ HARINI H (AIML)
 
 ![HELLO CUSTOMIZED](https://github.com/harinihari012/7376212AL115/assets/104426738/d2c9c3a7-d7ea-4049-bfcb-621a87158ed2)
 
+![COLOR CUSTOMIZED HTTP](https://github.com/harinihari012/7376212AL115/assets/104426738/6ff726da-d3b9-43b5-88ba-73217f4e55a0)
+
+10.testing our website code in postman: ( i am checking only for two websites)
+![image](https://github.com/harinihari012/7376212AL115/assets/104426738/ae42592d-c200-4754-954b-220d88fd2c78)
+
 
 
