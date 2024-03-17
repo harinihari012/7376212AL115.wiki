@@ -47,5 +47,22 @@ HARINI H (AIML)
 
 DOCKER IMAGE STARTS.....
 
-11. 
+11. Running of Docker file 
+![Screenshot 2024-03-17 152937](https://github.com/harinihari012/7376212AL115/assets/104426738/b1765881-73bd-4000-b57e-dae6dc3096e2)
+
+![docker reduced size](https://github.com/harinihari012/7376212AL115/assets/104426738/6f7b3510-05ce-46aa-a9aa-595a85dd4e6e)
+in the above way we can reduce the size
+to share the code we can use docker.We will share using docker hub
+
+docker push 
+
+12. 
+![image](https://github.com/harinihari012/7376212AL115/assets/104426738/288df5f4-f0a4-4ca4-b9c4-f754a337b2c8)
+
+changing image passsword 
+![Screenshot 2024-03-17 154713](https://github.com/harinihari012/7376212AL115/assets/104426738/892ba0d3-b599-44f7-9947-5f70b85a0743)
+
+as we can see the sizes are reduced 
+![renamed names](https://github.com/harinihari012/7376212AL115/assets/104426738/b11634e1-5a1c-4a1e-bfcc-a2b60c2f798b)
+
 
